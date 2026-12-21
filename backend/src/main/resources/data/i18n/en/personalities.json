@@ -5964,5 +5964,11 @@
     "role": "Legendary Emperor of Japan",
     "lifespan": "711–585 BC",
     "description": "The first legendary emperor of Japan according to the Kojiki and Nihon Shoki, Jimmu, a descendant of the sun goddess Amaterasu, is said to have conquered Yamato by force of arms and founded the imperial line, a central myth of State Shinto and Japanese nationalism."
-  }
+  },
+  {
+    "id": "krishna",
+    "name": "Krishna",
+    "role": "Philosopher, Statesman, and de facto ruler of the Vṛṣṇi Yadavas",
+    "description": "De facto ruler of the Vṛṣṇis, master strategist, and avatara of Vishnu, Shri Krishna consolidated Dharmic statecraft, advocating constitutional order, regional federalism, dharmayuddha (righteous war) and pragmatic ethics to preserve systemic duty."
+  } 
 ]
