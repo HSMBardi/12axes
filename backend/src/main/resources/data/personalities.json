@@ -15729,6 +15729,49 @@
     "religions": [
       "hinduism"
     ]
-  }
+  },
+    {"id": "sudas-paijavana",
+    "name": "Sudas Paijavana",
+    "role": "imperador dos Tṛtsu-Bharatas",
+    "category": "politico",
+    "lifespan": null,
+    "description": "um descendente de Chakravarti Bharata Daushyanti, Sudas juntamente com o seu sacerdote principal Vashistha conquistou 10 clãs durante o Dasharajna Yuddha.",
+    "imagePath": "/personalities/portraits/sudas.jpg",
+    "imageSourceName": null,
+    "imageSourceUrl": null,
+    "imageNote": "Representação de Sudas Paijavana via Achintya Venkatesh",
+    "religions": [
+      "hinduism"
+    ]
+  },
+ {"id": "samvarana",
+    "name": "Samvarana",
+    "role": "imperador dos Puru-Bharatas",
+    "category": "politico",
+    "lifespan": null,
+    "description": "Descendente de Chakravarti Bharata através de Ṛksha, Samvarana foi exilado de Hastinapura pelo seu primo Sudas. Reuniu então 10 clãs para lutar contra ele, mas acabou por perder. Após um longo exílio, reconquistou Hastinapura da família de Sudas. O seu filho Kuru reconquistou então Vara Pṛthivya, a que deu o nome de Kurukshetra em sua honra.",
+    "imagePath": "/personalities/portraits/samvarana.jpg",
+    "imageSourceName": null,
+    "imageSourceUrl": null,
+    "imageNote": "Representação de Samvarana",
+    "religions": [
+      "hinduism"
+    ]
+  },
+   {"id": "rama",
+    "name": "Rama",
+    "role": "imperador do Kosala e Bharatavarsha",
+    "category": "politico",
+    "lifespan": "5114-5044 BCE",
+    "description": "Membro da dinastia Ikshvaku, filho de Dasharatha e avatar de Vishnu, Rama era conhecido pela sua força, coragem e governo piedoso em Ayodhya e Aryavarta após a sua derrota de Ravana, região conhecida como Ramarajya.",
+    "imagePath": "/personalities/portraits/ram.jpg",
+    "imageSourceName": null,
+    "imageSourceUrl": null,
+    "imageNote": "Representação de Rama",
+    "religions": [
+      "hinduism"
+    ]
+  } 
+  
   
 ]
