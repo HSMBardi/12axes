@@ -14289,7 +14289,7 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg",
     "imageNote": "Retrato de Subhas Chandra Bose via Wikimedia Commons.",
-    "religions": [],
+    "religions": ["hinduism"],
     "regions": [
       "asia"
     ]
